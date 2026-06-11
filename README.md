@@ -44,3 +44,7 @@ This project was created to practice:
 ## Author
 
 Harika
+
+## Output Screenshot
+this is the output of the student management system project.
+![output](output.png)
